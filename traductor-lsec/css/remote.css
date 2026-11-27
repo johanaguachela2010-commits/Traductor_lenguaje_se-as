@@ -1,0 +1,27 @@
+.msg-err,.msg-info{min-height:24px;margin:10px 0 0;font-size:14px}
+.msg-err{color:#B42318}.msg-info{color:var(--mut)}
+.lista{margin:0;padding-left:20px;color:var(--mut);font-size:15px}.lista li{margin-bottom:8px}
+code{padding:2px 6px;border-radius:6px;background:var(--ac2);color:var(--ac);font-size:13px}
+.trad{min-height:22px;margin:8px 0 12px;color:var(--mut);font-size:14px}
+.estado-remoto{display:inline-flex;align-items:center;gap:9px;margin:0;padding:8px 14px;border-radius:99px;background:var(--ac2);color:var(--ac);font-size:14px;font-weight:600}
+.estado-remoto::before{content:"";width:9px;height:9px;border-radius:50%;background:#8A8FB8}
+.estado-remoto.live{background:#DFF5EC;color:var(--ok)}
+.estado-remoto.live::before{background:#0F7A55}
+.estado-remoto.bad{background:#FEE4E2;color:#B42318}
+.estado-remoto.bad::before{background:#B42318}
+.sala{margin-top:24px}
+.sala-cabecera{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.codigo{display:inline-block;padding:6px 14px;border:1.5px dashed var(--ac);border-radius:12px;color:var(--ac);font-size:28px;font-weight:700;letter-spacing:.18em}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row .in{flex:1;min-width:160px;margin:0}
+.cam{position:relative;aspect-ratio:4/3;margin:14px 0;border-radius:20px;background:var(--ink);overflow:hidden}
+.cam video,.cam canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.cam video{transform:scaleX(-1)}
+.cam.remota video{transform:none}
+.cam canvas{opacity:0}
+.cam.detectando video{opacity:0}
+.cam.detectando canvas{opacity:1}
+.etiqueta{position:absolute;top:12px;left:12px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.16);color:#fff;font-size:13px;font-weight:600}
+.blk{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.res,.recibido{display:block;min-height:28px;color:var(--mut);font-size:15px}
+.recibido{color:var(--ink);font-size:18px;font-weight:600}
+@media(max-width:900px){.sala-cabecera{align-items:flex-start}.grid.g2{grid-template-columns:1fr}}

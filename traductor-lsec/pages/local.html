@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modo local · Traductor LSEC</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/local.css"><link rel="stylesheet" href="../css/avatar.css">
+<link rel="manifest" href="../manifest.json"><meta name="theme-color" content="#3B3FD8"><link rel="icon" href="../assets/icons/icon-192.png">
+</head>
+<body>
+<header class="top"><a class="logo" href="../index.html"><span class="mk">L</span>Traductor LSEC</a><button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button><nav class="tabs" id="nav"><a href="../index.html">Inicio</a><a href="local.html" data-page="local.html">Modo local</a><a href="remote.html" data-page="remote.html">Modo remoto</a><a href="entrenar.html" data-page="entrenar.html">Entrenar señas</a></nav></header>
+<main class="w compacta"><p class="h">Dos personas, una computadora</p><h1>Modo local</h1><p class="aviso" id="aviso" role="status" hidden></p><p class="trad">Prototipo educativo: no hay señas LSEC validadas. Las animaciones y el reconocimiento son demostraciones.</p><div class="paneles">
+<section class="card panel" data-panel="1" aria-labelledby="t1">
+<h2 id="t1">Persona 1</h2>
+<label class="h" for="sel1">Cámara</label><select class="in" id="sel1"></select>
+<div class="escena"><div class="cam"><video playsinline muted></video><canvas></canvas><div class="estado"><span class="dot"></span><span class="et">Cámara apagada</span></div><div class="msg">Pulsa «Activar cámara» para empezar.</div></div><div class="avatar-box"><button class="btn-expandir" type="button" aria-label="Agrandar avatar" aria-pressed="false" title="Agrandar avatar">+</button><div class="avatar" data-avatar></div></div></div>
+<button class="btn btn-cam">Activar cámara</button>
+<div class="blk"><p class="h">Seña reconocida</p><output class="res">Activa la cámara para reconocer señas.</output><div class="row"><button class="btn alt btn-enviar-sena" hidden>Enviar seña</button><button class="btn alt btn-borrar-sena">Borrar</button></div></div>
+<div class="blk"><label class="h" for="txt1">Mensaje para la otra persona</label>
+<div class="row"><input class="in" id="txt1" placeholder="Escribe o usa el micrófono" autocomplete="off"><button class="btn btn-enviar">Enviar</button><button class="btn alt btn-mic">Micrófono</button></div></div>
+<div class="blk"><p class="h">Mensaje recibido</p><output class="recibido">Aún no hay mensajes.</output><p class="trad" role="status"></p>
+<div class="row"><button class="btn alt btn-oir">Escuchar</button><button class="btn alt btn-rep">Repetir seña</button><button class="btn alt btn-pausa">Pausar</button><button class="btn alt btn-stop">Detener</button></div></div>
+
+</section>
+<section class="card panel" data-panel="2" aria-labelledby="t2">
+<h2 id="t2">Persona 2</h2>
+<label class="h" for="sel2">Cámara</label><select class="in" id="sel2"></select>
+<div class="escena"><div class="cam"><video playsinline muted></video><canvas></canvas><div class="estado"><span class="dot"></span><span class="et">Cámara apagada</span></div><div class="msg">Pulsa «Activar cámara» para empezar.</div></div><div class="avatar-box"><button class="btn-expandir" type="button" aria-label="Agrandar avatar" aria-pressed="false" title="Agrandar avatar">+</button><div class="avatar" data-avatar></div></div></div>
+<button class="btn btn-cam">Activar cámara</button>
+<div class="blk"><p class="h">Seña reconocida</p><output class="res">Activa la cámara para reconocer señas.</output><div class="row"><button class="btn alt btn-enviar-sena" hidden>Enviar seña</button><button class="btn alt btn-borrar-sena">Borrar</button></div></div>
+<div class="blk"><label class="h" for="txt2">Mensaje para la otra persona</label>
+<div class="row"><input class="in" id="txt2" placeholder="Escribe o usa el micrófono" autocomplete="off"><button class="btn btn-enviar">Enviar</button><button class="btn alt btn-mic">Micrófono</button></div></div>
+<div class="blk"><p class="h">Mensaje recibido</p><output class="recibido">Aún no hay mensajes.</output><p class="trad" role="status"></p>
+<div class="row"><button class="btn alt btn-oir">Escuchar</button><button class="btn alt btn-rep">Repetir seña</button><button class="btn alt btn-pausa">Pausar</button><button class="btn alt btn-stop">Detener</button></div></div>
+
+</section>
+</div></main>
+<script src="../js/app.js"></script><script src="../js/navigation.js"></script><script src="../js/camera.js"></script>
+<script src="../data/animationMappings.js"></script><script src="../data/phrases.js"></script><script src="../data/vocabulary.js"></script><script src="../data/recordings.js"></script>
+<script src="../js/languageProcessor.js"></script><script src="../js/avatar2D.js"></script><script src="../js/animationManager.js"></script><script src="../js/translationEngine.js"></script>
+<script src="../js/storage.js"></script><script src="../js/learnedSigns.js"></script><script src="../js/handToAvatar.js"></script><script src="../js/handDetection.js"></script><script src="../js/signRecognition.js"></script><script src="../js/speechRecognition.js"></script><script src="../js/textToSpeech.js"></script><script src="../js/localMode.js"></script>
+</body>
+</html>

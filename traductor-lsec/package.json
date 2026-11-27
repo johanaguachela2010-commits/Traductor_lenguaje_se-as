@@ -1,0 +1,9 @@
+{
+  "name": "traductor-lsec",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo educativo de traducción bidireccional entre LSEC y español",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

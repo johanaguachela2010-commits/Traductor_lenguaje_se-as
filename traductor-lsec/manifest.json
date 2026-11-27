@@ -1,0 +1,16 @@
+{
+  "name": "Traductor LSEC",
+  "short_name": "Traductor LSEC",
+  "description": "Comunicación entre personas sordas y oyentes con señas, texto y voz. Prototipo educativo.",
+  "lang": "es",
+  "start_url": "index.html",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#F5F6FB",
+  "theme_color": "#3B3FD8",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

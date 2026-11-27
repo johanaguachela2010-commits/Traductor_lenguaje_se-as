@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traductor LSEC</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/home.css">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#3B3FD8"><link rel="icon" href="assets/icons/icon-192.png">
+</head>
+<body>
+<header class="top"><a class="logo" href="index.html"><span class="mk">L</span>Traductor LSEC</a>
+<button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav class="tabs" id="nav"><a href="#como">Cómo funciona</a><a href="#funciones">Funciones</a><a href="#modalidad">Modalidades</a><a href="pages/local.html">Modo local</a><a href="pages/remote.html">Modo remoto</a><a href="pages/entrenar.html">Entrenar señas</a></nav></header>
+<main class="w">
+<section class="hero"><p class="h">Prototipo educativo</p>
+<h1>Comunicación entre personas sordas y oyentes</h1>
+<p class="lead">Traductor LSEC ayuda a que dos personas se comuniquen con señas, texto y voz. Un avatar 2D mostrará las señas de la Lengua de Señas Ecuatoriana que estén validadas.</p>
+<div class="acts"><a class="btn" href="#modalidad">Comenzar</a><a class="btn alt" href="pages/local.html">Modo local</a><a class="btn alt" href="pages/remote.html">Modo remoto</a></div></section>
+<section class="sec" id="como"><h2>Cómo funciona</h2>
+<div class="grid g4">
+<article class="card"><span class="num">1</span><h3>Señas a texto y voz</h3><p>La cámara detecta la mano, un clasificador reconoce la seña y la app muestra la palabra y la pronuncia.</p></article>
+<article class="card"><span class="num">2</span><h3>Voz a texto</h3><p>El micrófono convierte lo que dices en texto, que puedes editar antes de enviarlo.</p></article>
+<article class="card"><span class="num">3</span><h3>Texto a voz</h3><p>Los mensajes escritos o recibidos se leen en voz alta.</p></article>
+<article class="card"><span class="num">4</span><h3>Texto a señas</h3><p>Una frase de la biblioteca validada se reproduce con el avatar 2D. Si no está, la app lo indica.</p></article>
+</div></section>
+<section class="sec" id="funciones"><h2>Funciones y estado</h2>
+<div class="grid g3">
+<article class="card"><span class="chip ok">Disponible</span><h3>Cámaras del modo local</h3><p>Dos paneles con cámara independiente y aviso si solo hay una.</p></article>
+<article class="card"><span class="chip ok">Disponible</span><h3>Reconocimiento de señas</h3><p>Reconoce las señas que enseñes en «Entrenar señas». Usa una mano y posiciones fijas.</p></article>
+<article class="card"><span class="chip ok">Disponible en modo local</span><h3>Voz y texto</h3><p>Voz a texto y texto a voz. Funcionan en Chrome y con Internet.</p></article>
+<article class="card"><span class="chip ok">Base lista</span><h3>Avatar 2D</h3><p>Personaje 2D con brazos, manos y dedos. Sus animaciones son de prueba y todavía no son señas de la LSEC.</p></article>
+<article class="card"><span class="chip pend">Sin validar</span><h3>Datos LSEC</h3><p>No hay señas validadas. El reconocimiento y las animaciones son demostraciones técnicas, no una traducción real.</p></article>
+<article class="card"><span class="chip ok">Disponible · Fase 5</span><h3>Modo remoto</h3><p>Salas con código y videollamada WebRTC. Requiere configurar Firebase propio.</p></article>
+<article class="card"><span class="chip ok">Disponible</span><h3>Instalación (PWA)</h3><p>Se puede instalar desde Chrome con localhost o HTTPS. Sin Internet abre la interfaz, pero no la cámara con IA, la voz en línea ni las videollamadas.</p></article>
+</div></section>
+<section class="sec" id="modalidad"><h2>Elige cómo comunicarte</h2>
+<div class="grid g2">
+<article class="card mode"><h3>Comunicación local</h3><p>Dos personas usan la aplicación desde una misma computadora.</p><a class="btn" href="pages/local.html">Entrar al modo local</a></article>
+<article class="card mode"><h3>Comunicación remota</h3><p>Dos personas usan dispositivos distintos y se conectan con una sala virtual.</p><a class="btn" href="pages/remote.html">Entrar al modo remoto</a></article>
+</div></section>
+</main>
+<footer>Traductor LSEC · prototipo educativo. No es un sistema certificado de interpretación.</footer>
+<script src="js/app.js"></script><script src="js/navigation.js"></script>
+</body>
+</html>

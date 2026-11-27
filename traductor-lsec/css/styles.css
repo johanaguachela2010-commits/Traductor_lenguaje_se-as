@@ -1,0 +1,40 @@
+:root{--ink:#1B1F3B;--mut:#4B4F7A;--bg:#F5F6FB;--ac:#3B3FD8;--ac2:#E9EAFB;--line:#E3E5F4;--ok:#0F7A55;--warn:#8A5A00}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:0 48px;background:#fff;box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700;text-decoration:none;color:var(--ink)}
+.mk{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:11px;background:var(--ac);color:#fff;font-size:17px}
+.tabs{display:flex;gap:6px}
+.tabs a{padding:10px 16px;border-radius:14px;color:var(--mut);font-size:15px;font-weight:600;text-decoration:none;transition:background .2s}
+.tabs a:hover,.tabs a[aria-current]{background:var(--ac2);color:var(--ac)}
+.menu{display:none;min-height:44px;padding:0 16px;border:0;border-radius:14px;background:var(--ac2);color:var(--ac);font-family:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.w{max-width:1120px;margin:0 auto;padding:40px 24px}
+h1{margin:0 0 16px;font-size:40px;line-height:1.15;letter-spacing:-.02em}
+h2{margin:0 0 16px;font-size:26px;letter-spacing:-.01em}
+.h{margin:0 0 4px;font-size:13px;font-weight:600;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:0;border-radius:16px;background:var(--ac);color:#fff;font-family:inherit;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer;transition:opacity .2s}
+.btn.alt{background:var(--ac2);color:var(--ac)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.card{background:#fff;border-radius:24px;padding:24px;box-shadow:0 1px 3px rgba(27,31,59,.08)}
+.chip{display:inline-block;padding:4px 12px;border-radius:99px;background:var(--ac2);color:var(--ac);font-size:13px;font-weight:600}
+.chip.ok{background:#DFF5EC;color:var(--ok)}.chip.pend{background:#FFF1D6;color:var(--warn)}
+.in{width:100%;min-height:48px;padding:0 14px;border:1.5px solid #C9CCEA;border-radius:14px;background:#fff;color:var(--ink);font-family:inherit;font-size:16px}
+footer{padding:32px 24px;text-align:center;color:var(--mut);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:760px){.top{padding:0 16px;flex-wrap:wrap}.menu{display:block}.tabs{display:none;width:100%;flex-direction:column;padding-bottom:12px}.tabs.open{display:flex}h1{font-size:30px}}
+
+/* Páginas de uso continuo: menos aire vertical para tener cámara, avatar y controles a la vista. */
+.w.compacta{padding-top:24px;padding-bottom:24px}
+.compacta h1{font-size:34px;margin-bottom:12px}
+.compacta .card{padding:18px}
+.compacta .aviso{margin-bottom:12px;padding:10px 14px}
+.compacta .panel>.btn{margin-top:10px}
+.compacta .cam{margin:10px 0;aspect-ratio:16/10}
+.compacta .blk{margin-top:12px;padding-top:12px}
+.compacta .res{min-height:32px;margin-bottom:6px}
+.compacta .recibido{min-height:24px}
+.compacta .trad{min-height:18px;margin:6px 0 8px}
+.compacta .ver-sena{margin-top:10px}
+@media(max-width:760px){.w.compacta{padding-top:18px;padding-bottom:18px}.compacta h1{font-size:28px}.compacta .card{padding:14px}}
