@@ -68,3 +68,4 @@ Con el servidor local (`node server.js`), Chrome ofrece instalar la app. Si aña
 ## Estructura
 
 `docs/` · `index.html` · `pages/` · `css/` · `js/` · `data/` · `assets/` · `manifest.json` · `service-worker.js` · `server.js` · `package.json`
+Actualizacion
