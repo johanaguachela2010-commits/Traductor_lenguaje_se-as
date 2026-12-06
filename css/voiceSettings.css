@@ -1,0 +1,22 @@
+/* Sección «Voz»: compacta, legible y con el mismo estilo que el resto de la app. */
+.voz-box{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(233,234,251,.48)}
+.voz-titulo{margin:0 0 8px;font-size:15px;letter-spacing:-.01em}
+.voz-fila{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px}
+.voz-fila>.h{flex:1 1 100%;margin:0}
+.voz-fila+.voz-fila{margin-top:8px}
+.voz-select{flex:1 1 170px;min-width:0;min-height:42px;font-size:13px}
+.voz-probar{min-height:42px;padding:0 14px;font-size:13px}
+.voz-desc{margin:8px 0 0;font-size:12px;color:var(--mut)}
+.voz-volumen{display:flex;align-items:center;gap:10px;margin-top:10px}
+.voz-volumen>.h{flex:0 0 auto;margin:0}
+.voz-volumen input[type=range]{flex:1 1 auto;min-width:90px;accent-color:var(--ac)}
+.voz-vol-numero{flex:0 0 38px;text-align:right;font-size:12px;font-weight:700;color:var(--ac)}
+.voz-indicador{margin:8px 0 0;font-size:12px;color:var(--mut);overflow-wrap:anywhere}
+.voz-etiqueta{margin-left:6px;padding:3px 9px;font-size:11px}
+.voz-aviso{margin:6px 0 0;font-size:12px;color:var(--warn)}
+.voz-detalle{margin-top:8px}
+.voz-detalle summary{font-size:12px;font-weight:700;color:var(--ac);cursor:pointer}
+.voz-ocultos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;margin-top:8px;font-size:12px;color:var(--mut)}
+.voz-ocultos label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.voz-ocultos input{accent-color:var(--ac)}
+@media(max-width:760px){.voz-ocultos{grid-template-columns:1fr}.voz-box{padding:10px 12px}}

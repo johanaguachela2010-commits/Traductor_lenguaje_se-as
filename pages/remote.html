@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modo remoto · Traductor LSEC</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/home.css"><link rel="stylesheet" href="../css/remote.css"><link rel="stylesheet" href="../css/avatar.css"><link rel="stylesheet" href="../css/voiceSettings.css">
+<link rel="manifest" href="../manifest.json"><meta name="theme-color" content="#3B3FD8"><link rel="icon" href="../assets/icons/icon-192.png">
+</head>
+<body>
+<header class="top"><a class="logo" href="../index.html"><span class="mk">L</span>Traductor LSEC</a><button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button><nav class="tabs" id="nav"><a href="../index.html">Inicio</a><a href="local.html" data-page="local.html">Modo local</a><a href="remote.html" data-page="remote.html">Modo remoto</a><a href="entrenar.html" data-page="entrenar.html">Entrenar señas</a></nav></header>
+<main class="w compacta"><p class="h">Dos dispositivos, una sala</p><h1>Modo remoto</h1>
+<p class="trad">Prototipo educativo: no hay señas LSEC validadas. La videollamada es real; las animaciones y el reconocimiento siguen siendo demostraciones.</p>
+<p id="estadoRemoto" class="estado-remoto" role="status">Sin configurar</p>
+<p id="avisoRemoto" class="msg-info" role="status"></p>
+
+<section id="entrada" class="grid g2">
+<article class="card"><span class="chip ok">Disponible · Fase 5</span><h3>Crear una sala</h3><p>Genera un código de seis caracteres y compártelo con la otra persona. Necesitas Firebase configurado e Internet.</p><button class="btn" id="btnCrear">Crear sala</button></article>
+<article class="card"><span class="chip ok">Disponible · Fase 5</span><h3>Unirse con un código</h3>
+<form id="formUnir" novalidate><label class="h" for="codigo">Código de la sala (6 letras o números)</label><input class="in" id="codigo" maxlength="6" autocomplete="off" inputmode="text"><p class="row"><button class="btn" type="submit">Unirse</button></p><p id="msgCodigo" class="msg-info" role="status"></p></form></article>
+</section>
+
+<section id="salaActiva" class="card sala" hidden>
+<div class="sala-cabecera"><div><p class="h">Código de la sala</p><output id="codigoSala" class="codigo">------</output></div>
+<div class="row"><button class="btn alt" id="btnCopiar">Copiar código</button><button class="btn alt" id="btnSalir">Salir de la sala</button></div></div>
+<div class="row"><button class="btn alt" id="btnMicro">Silenciar micrófono</button><button class="btn alt" id="btnCamara">Apagar cámara</button></div>
+</section>
+
+<section id="llamada" class="sec" hidden><div class="grid g2">
+<article class="card"><h3>Tu cámara y micrófono</h3>
+<div class="cam" id="camLocal"><video id="videoLocal" autoplay playsinline muted></video><canvas id="lienzoLocal"></canvas><span class="etiqueta">Tú</span></div>
+<div class="blk"><p class="h">Seña reconocida (demostración)</p><output id="resena" class="res">Activa la sala para reconocer señas.</output><div class="row"><button class="btn alt" id="btnEnviarSena" hidden>Enviar seña</button><button class="btn alt" id="btnBorrarSena">Borrar</button></div></div>
+<div class="blk"><p class="h">Enviar mensaje</p><label class="h" for="txtMensaje">Texto para la otra persona</label>
+<div class="row"><input class="in" id="txtMensaje" placeholder="Escribe o usa el micrófono" autocomplete="off"><button class="btn" id="btnEnviar">Enviar</button><button class="btn alt" id="btnVoz">Micrófono</button></div>
+<p class="h">Último mensaje enviado</p><output id="enviado" class="res">Aún no has enviado mensajes.</output></div>
+</article>
+<article class="card"><h3>Otra persona y traducción</h3>
+<div class="escena"><div class="cam remota"><video id="videoRemoto" autoplay playsinline></video><span class="etiqueta">Otra persona</span></div><div class="avatar-box"><button class="btn-expandir" type="button" aria-label="Agrandar avatar" aria-pressed="false" title="Agrandar avatar">+</button><div class="avatar" id="avatarRemoto"></div></div></div>
+<p class="msg-info">El audio y el video viajan directamente entre los dispositivos con WebRTC; Firebase solo ayuda a encontrar la sala.</p>
+<div class="blk"><p class="h">Mensaje recibido</p><output id="recibido" class="recibido">Aún no hay mensajes.</output><p id="traduccion" class="trad" role="status"></p>
+<div class="row"><button class="btn alt" id="btnOir" disabled>Escuchar</button><button class="btn alt" id="btnRep">Repetir seña</button><button class="btn alt" id="btnPausa">Pausar</button><button class="btn alt" id="btnStop">Detener</button></div></div>
+<div class="voz-contenedor" data-voz="remoto"></div>
+</article>
+</div></section>
+
+<section class="sec"><div class="card"><h3>Qué necesita el modo remoto</h3>
+<ul class="lista"><li>Un proyecto de Firebase propio con Authentication anónima y Realtime Database; las credenciales van en <code>js/firebaseConfig.js</code>.</li><li>Conexión a Internet y HTTPS cuando la app esté publicada (en local, <code>localhost</code>).</li><li>Permiso de cámara y micrófono en ambos dispositivos.</li><li>Servidores STUN públicos por defecto; en redes restringidas puede hacer falta un servidor TURN.</li></ul></div></section>
+<details class="ayuda"><summary>Atajos y consejos de uso</summary><ul><li>Pulsa <strong>Enter</strong> en el campo de mensaje para enviarlo.</li><li>El botón <strong>+</strong> agranda el avatar y <strong>◐</strong> cambia su apariencia.</li><li>«Copiar código» prepara el enlace de la sala para compartirlo por otro medio.</li></ul></details>
+</main>
+
+<script src="../js/app.js"></script><script src="../js/navigation.js"></script><script src="../js/firebaseConfig.js"></script>
+<script src="../data/animationMappings.js"></script><script src="../data/phrases.js"></script><script src="../data/vocabulary.js"></script><script src="../data/recordings.js"></script>
+<script src="../js/languageProcessor.js"></script><script src="../js/avatar2D.js"></script><script src="../js/animationManager.js"></script><script src="../js/translationEngine.js"></script>
+<script src="../js/storage.js"></script><script src="../js/learnedSigns.js"></script><script src="../js/handToAvatar.js"></script><script src="../js/handDetection.js"></script><script src="../js/signRecognition.js"></script>
+<script src="../js/speechRecognition.js"></script><script src="../js/voiceSettings.js"></script><script src="../js/textToSpeech.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="../js/remoteSignaling.js"></script><script src="../js/remoteMode.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+.msg-err,.msg-info{min-height:20px;margin:8px 0 0;font-size:13px}
+.msg-err{color:var(--danger)}.msg-info{color:var(--mut)}
+.lista{margin:0;padding-left:20px;color:var(--mut);font-size:14px}.lista li{margin-bottom:8px}
+code{padding:2px 6px;border-radius:6px;background:var(--ac2);color:var(--ac);font-size:12px}
+.trad{min-height:18px;margin:6px 0 8px;color:var(--mut);font-size:13px}
+.estado-remoto{display:inline-flex;align-items:center;gap:9px;margin:0;padding:8px 14px;border-radius:99px;background:var(--ac2);color:var(--ac);font-size:13px;font-weight:700}
+.estado-remoto::before{content:"";width:9px;height:9px;border-radius:50%;background:#9AA0C8}
+.estado-remoto.live{background:#DFF5EC;color:var(--ok)}
+.estado-remoto.live::before{background:#0F7A55;box-shadow:0 0 0 3px rgba(15,122,85,.16)}
+.estado-remoto.bad{background:#FEE4E2;color:var(--danger)}
+.estado-remoto.bad::before{background:var(--danger)}
+.sala{margin-top:16px}
+.sala-cabecera{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.codigo{display:inline-block;padding:8px 16px;border:1.5px dashed var(--ac);border-radius:12px;background:var(--ac2);color:var(--ac);font-size:26px;font-weight:700;letter-spacing:.18em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row .in{flex:1;min-width:160px;margin:0}
+.cam{position:relative;aspect-ratio:4/3;margin:10px 0;border-radius:18px;background:#12162E;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.cam video,.cam canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.cam video{transform:scaleX(-1)}
+.cam.remota video{transform:none}
+.cam canvas{opacity:0}
+.cam.detectando video{opacity:0}
+.cam.detectando canvas{opacity:1}
+.etiqueta{position:absolute;top:10px;left:10px;padding:6px 12px;border-radius:99px;background:rgba(18,22,46,.58);backdrop-filter:blur(8px);color:#fff;font-size:12px;font-weight:700}
+.blk{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.res,.recibido{display:block;min-height:28px;padding:8px 12px;border-left:3px solid var(--ac);border-radius:4px 12px 12px 4px;background:linear-gradient(90deg,#EEF0FF,#FAFAFF);color:var(--mut);font-size:14px}
+.recibido{color:var(--ink);font-size:17px;font-weight:700;border-left-color:var(--ac3)}
+@media(max-width:900px){.sala-cabecera{align-items:flex-start}.grid.g2{grid-template-columns:1fr}}
