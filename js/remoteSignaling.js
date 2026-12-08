@@ -9,7 +9,7 @@ LSEC.remoto = (function () {
   const SIN_WEBRTC = "Este navegador no admite WebRTC o no permite cámara y micrófono. Usa Chrome con localhost o HTTPS.";
 
   const eventos = { estado() {}, mensaje() {}, error() {}, mensajeRecibido() {} };
-  let app = null, aut = null, db = null;
+  let app = null, aut = null, db = null, cargandoFirebase = null;
   let salaRef = null, codigoSala = null, yo = null, otro = null;
   let localStream = null, pc = null, videoLocal = null, videoRemoto = null;
   let escuchas = [], senalesPendientes = [], candidatos = [], negociadoCon = null, saliendo = false;
@@ -43,7 +43,7 @@ LSEC.remoto = (function () {
     if (app && aut && db) return;
     if (cargandoFirebase) return cargandoFirebase;
     cargandoFirebase = (async () => {
-      const falta = configFaltante();
+      const falta = configLista() ? "" : CONFIG_FALTANTE;
       if (falta) { fallar(falta); throw new Error(falta); }
       if (LSEC.firebase && LSEC.firebase.asegurar) {
         // Bootstrap compartido: conserva cualquier sesi?n existente (admin o an?nima).
