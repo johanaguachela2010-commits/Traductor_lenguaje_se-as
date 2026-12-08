@@ -59,3 +59,10 @@ footer{padding:28px 24px;text-align:center;color:var(--mut);font-size:14px}
 .panel{border-top:4px solid var(--ac)}
 .panel[data-panel="2"]{border-top-color:var(--ac3)}
 @media(max-width:760px){.w.compacta{padding-top:18px;padding-bottom:18px}.compacta h1{font-size:28px}.compacta .card{padding:14px}}
+
+
+/* Mensajes de estado (admin/auth) */
+.msg-ok{color:#1f7a4d;font-weight:600}
+.msg-err{color:#b42318;font-weight:600}
+.msg-info{color:#425466}
+#panelDev[hidden],#loginDev[hidden]{display:none !important}

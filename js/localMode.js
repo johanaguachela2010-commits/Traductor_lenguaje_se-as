@@ -109,6 +109,8 @@
       alEstado: (s) => (p.mic.textContent = s === "escuchando" ? "Escuchando…" : "Micrófono"),
       alError: (m) => aviso(p, m),
     });
+
+
     q(".btn-oir").onclick = () => { if (!p.ult) aviso(p, "Todavía no hay un mensaje para escuchar."); else if (!LSEC.tts.hablar(p.ult, { perfil: "local-" + (i + 1) })) aviso(p, "Este navegador no admite voz sintetizada."); };
     q(".btn-rep").onclick = () => p.rep.repetir();
     p.pausa.onclick = () => { if (p.rep.estado() === "reproduciendo") { p.rep.pausar(); p.pausa.textContent = "Reanudar"; } else { p.rep.reanudar(); p.pausa.textContent = "Pausar"; } };
@@ -119,6 +121,12 @@
 // Reconocimiento de señas en cada panel (Fase 6)
 (function () {
   const S = LSEC.senas;
+  // Cargar grabaciones desde Firebase (lectura p?blica) sin bloquear la UI.
+  if (LSEC.almacen && LSEC.almacen.cargarRemoto) {
+    LSEC.almacen.cargarRemoto().then(() => {
+      if (S && typeof S.recargar === "function") S.recargar();
+    }).catch(() => {});
+  }
   LSEC.paneles.forEach((p, i) => {
     const q = (s) => p.el.querySelector(s), res = q(".res");
     const rec = S.crearReconocedor(

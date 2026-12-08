@@ -40,12 +40,28 @@ LSEC.remoto = (function () {
   }
 
   async function iniciarFirebase() {
-    if (!app) {
-      app = window.firebase.apps && firebase.apps.length ? firebase.app() : firebase.initializeApp(LSEC.firebaseConfig);
-      aut = firebase.auth(); // se inicializa antes que Database para evitar avisos del SDK
-      db = firebase.database();
-    }
-    if (!aut.currentUser) await aut.signInAnonymously();
+    if (app && aut && db) return;
+    if (cargandoFirebase) return cargandoFirebase;
+    cargandoFirebase = (async () => {
+      const falta = configFaltante();
+      if (falta) { fallar(falta); throw new Error(falta); }
+      if (LSEC.firebase && LSEC.firebase.asegurar) {
+        // Bootstrap compartido: conserva cualquier sesi?n existente (admin o an?nima).
+        // Solo inicia sesi?n an?nima si no hay sesi?n, para no romper el modo desarrollador.
+        const s = await LSEC.firebase.asegurar();
+        app = s.app; aut = s.auth; db = s.db;
+        if (!aut.currentUser) await aut.signInAnonymously();
+      } else {
+        if (!window.firebase || !firebase.auth || !firebase.database) throw new Error(LIBS_FALTANTES);
+        const config = { ...LSEC.firebaseConfig };
+        delete config.modo; delete config.proyecto;
+        app = firebase.apps && firebase.apps.length ? firebase.app() : firebase.initializeApp(config);
+        aut = firebase.auth();
+        db = firebase.database();
+        if (!aut.currentUser) await aut.signInAnonymously();
+      }
+    })().finally(() => { cargandoFirebase = null; });
+    await cargandoFirebase;
   }
 
   async function abrirMedios() {

@@ -109,6 +109,13 @@ LSEC.senas = (function () {
       borrarFrase() { frase = []; ultima = null; retirado = false; tSinManos = 0; emitir(); },
     };
   }
+  function recargar() {
+    const ej = A.leer(A.CLAVES.ejemplos, []);
+    ejemplos.splice(0, ejemplos.length, ...(Array.isArray(ej) ? ej : []));
+    const extras = A.leer(A.CLAVES.vocabulario, []);
+    const nuevo = base.concat(Array.isArray(extras) ? extras : []);
+    vocab.splice(0, vocab.length, ...nuevo);
+  }
   return {
     esBase: (id) => base.some((b) => b.id === id),
     vocab: () => vocab,
@@ -121,5 +128,6 @@ LSEC.senas = (function () {
     total: () => ejemplos.length,
     etiqueta,
     crearReconocedor,
+    recargar,
   };
 })();

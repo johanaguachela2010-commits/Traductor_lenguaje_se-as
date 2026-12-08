@@ -1,13 +1,13 @@
 // Guarda los archivos propios de la app para abrirla sin conexión. No guarda servicios externos
 // (MediaPipe, Firebase, voz en línea, videollamadas), que sí necesitan Internet.
-const VERSION = "lsec-v23";
+const VERSION = "lsec-v24";
 const ARCHIVOS = [
   "./", "index.html", "manifest.json",
   "pages/local.html", "pages/remote.html", "pages/entrenar.html",
   "css/styles.css", "css/home.css", "css/local.css", "css/remote.css", "css/avatar.css", "css/voiceSettings.css",
   "js/app.js", "js/navigation.js", "js/camera.js", "js/languageProcessor.js", "js/avatar2D.js", "js/animationManager.js",
   "js/translationEngine.js", "js/speechRecognition.js", "js/textToSpeech.js", "js/handDetection.js", "js/signRecognition.js",
-  "js/localMode.js", "js/remoteMode.js", "js/remoteSignaling.js", "js/firebaseConfig.js", "js/trainer.js", "js/learnedSigns.js", "js/handToAvatar.js",
+  "js/localMode.js", "js/remoteMode.js", "js/remoteSignaling.js", "js/firebaseConfig.js", "js/firebaseApp.js", "js/adminAuth.js", "js/trainer.js", "js/learnedSigns.js", "js/handToAvatar.js",
   "js/storage.js", "js/backup.js", "js/voiceSettings.js", "server.js",
   "data/animationMappings.js", "data/phrases.js", "data/vocabulary.js", "data/recordings.js",
   "data/animationMappings.json", "data/phrases.json", "data/vocabulary.json", "data/recordings.json",

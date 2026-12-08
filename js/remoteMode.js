@@ -232,6 +232,13 @@
     .then(() => { datosListos = true; })
     .catch(() => avisar("No se pudieron cargar los datos de traducción. Revisa la carpeta data.", "err"));
 
+  // Cargar grabaciones desde Firebase (lectura p?blica) sin afectar WebRTC/salas.
+  if (LSEC.almacen && LSEC.almacen.cargarRemoto) {
+    LSEC.almacen.cargarRemoto().then(() => {
+      if (LSEC.senas && typeof LSEC.senas.recargar === "function") LSEC.senas.recargar();
+    }).catch(() => {});
+  }
+
   const razon = R.razonNoDisponible();
   if (razon) avisar(razon, "err");
   else if (!R.configLista()) avisar(CONFIG_MSJ_LOCAL(), "err");
