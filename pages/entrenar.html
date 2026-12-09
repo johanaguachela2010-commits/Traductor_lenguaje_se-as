@@ -2,64 +2,142 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entrenar señas - Traductor LSEC</title>
+<title>Entrenar señas · Traductor LSEC</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/local.css"><link rel="stylesheet" href="../css/avatar.css"><link rel="stylesheet" href="../css/voiceSettings.css">
-<link rel="manifest" href="../manifest.json"><meta name="theme-color" content="#3B3FD8"><link rel="icon" href="../assets/icons/icon-192.png">
+<link rel="manifest" href="../manifest.json"><meta name="theme-color" content="#13233D"><link rel="icon" href="../assets/icons/icon-192.png">
 </head>
 <body>
-<header class="top"><a class="logo" href="../index.html"><span class="mk">L</span>Traductor LSEC</a><button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button><nav class="tabs" id="nav"><a href="../index.html">Inicio</a><a href="local.html" data-page="local.html">Modo local</a><a href="remote.html" data-page="remote.html">Modo remoto</a><a href="entrenar.html" data-page="entrenar.html">Entrenar señas</a></nav></header>
-<main class="w compacta"><p class="h">Modo desarrollador</p><h1>Entrenar señas</h1>
+<div class="app-shell">
+  <aside class="sidebar" id="nav">
+    <a class="brand brand-desktop" href="../index.html"><span class="brand-mark">L</span><span class="brand-text">Traductor LSEC<small>Lengua de Señas Ecuatoriana</small></span></a>
+    <nav class="side-nav tabs" aria-label="Navegación principal">
+      <p class="side-label">Navegación</p>
+      <a href="../index.html" data-page="index.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg><span>Inicio</span></a>
+      <a href="../index.html#como"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg><span>Cómo funciona</span></a>
+      <a href="../index.html#modalidad"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="8" y="13" width="8" height="7" rx="1.5"/></svg><span>Modalidades</span></a>
+      <p class="side-label">Modos</p>
+      <a href="local.html" data-page="local.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="12" rx="2"/><path d="M8 19.5h8"/></svg><span>Modo local</span></a>
+      <a href="remote.html" data-page="remote.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="2.5"/><circle cx="17" cy="15" r="2.5"/><path d="M4 19c0-2.2 2.2-4 5-4s5 1.8 5 4M13.5 10c1.8 0 3.4.8 4.3 2"/></svg><span>Modo remoto</span></a>
+      <a href="entrenar.html" data-page="entrenar.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v4M12 17v4M4.2 7.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 16.8 7 14M17 7l2.8-2.8"/><circle cx="12" cy="12" r="3.2"/></svg><span>Entrenar señas</span></a>
+    </nav>
+    <div class="side-note">
+      <strong>Entrenar señas</strong>
+      <p>Área para administrar ejemplos y mejorar el reconocimiento del proyecto.</p>
+    </div>
+  </aside>
 
-<section class="card" id="accesoDev">
-  <p class="h">Acceso de desarrollador</p>
-  <p id="avisoAuth" class="msg-info" role="status">Comprobando sesión...</p>
-  <div id="loginDev">
-    <form id="formLogin" class="blk" novalidate>
-      <label class="h" for="correoAdmin">Correo</label>
-      <input class="in" id="correoAdmin" type="email" autocomplete="username" maxlength="120">
-      <label class="h" for="claveAdmin">Contraseña</label>
-      <input class="in" id="claveAdmin" type="password" autocomplete="current-password" maxlength="120">
-      <div class="row"><button class="btn" type="submit">Iniciar sesión</button></div>
-    </form>
-    <p class="trad">Solo cuentas autorizadas pueden administrar entrenamientos. Las contraseñas no se guardan en el navegador.</p>
-  </div>
-  <div id="sesionDev" class="blk">
-    <p class="trad" id="metaAdmin"></p>
-    <div class="row"><button class="btn alt" id="btnRefrescar" type="button">Actualizar permisos</button><button class="btn alt" id="btnSalir" type="button">Cerrar sesión</button></div>
-  </div>
-  <p id="estadoAuth" class="msg-info" role="status"></p>
-</section>
+  <div class="app-main">
+    <header class="mobile-bar">
+      <a class="mobile-brand" href="../index.html"><span class="brand-mark">L</span><span>Traductor LSEC</span></a>
+      <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+        <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menú</span>
+      </button>
+    </header>
 
-<div id="panelDev" hidden>
-  <div class="paneles">
-    <section class="card"><label class="h" for="selCam">Cámara</label><select class="in" id="selCam"><option value="">Cámara predeterminada</option></select>
-      <div class="escena"><div class="cam"><video id="video" playsinline muted></video><canvas id="lienzo"></canvas><div class="estado" id="estado"><span class="dot"></span><span id="et">Cámara apagada</span></div><div class="msg" id="msg">Pulsa "Activar cámara" para empezar.</div></div><div class="avatar-box"><button class="btn-expandir" type="button" aria-label="Agrandar avatar" aria-pressed="false" title="Agrandar avatar">+</button><div class="avatar" id="avatar"></div></div></div>
-      <button class="btn ancho" id="btnCam">Activar cámara</button>
-      <div class="row ver-sena"><button class="btn alt" id="btnVer">Ver seña grabada en el avatar</button></div>
-      <p class="trad" id="avisoPostura" role="status"></p>
-      <p class="trad">El avatar copia el brazo completo (hombro, codo, muñeca y dedos) y mide la altura contra la cabeza y el pecho. Es una aproximación, no una seña de LSEC validada.</p>
-      <details class="ayuda"><summary>Consejos para grabar</summary><ul><li>Coloca las manos donde se vean bien en la cámara y mantén la seña durante los 3 segundos.</li><li>El botón <strong>+</strong> agranda el avatar y <strong>◐</strong> cambia su apariencia.</li><li>Cada grabación se guarda sola.</li></ul></details>
-      <div class="voz-contenedor" data-voz="entrenar"></div>
-    </section>
-
-    <section class="card"><p class="h">Seña detectada</p><output class="recibido" id="actual">Sin seña</output>
-      <div class="blk"><label class="h" for="txtProbar">Probar un mensaje en el avatar</label><div class="row"><input class="in" id="txtProbar" maxlength="120" placeholder="Ejemplo: hola 1" autocomplete="off"><button class="btn alt" id="btnProbarAvatar">Ver en el avatar</button></div><p class="trad" id="avisoProbar" role="status">Cargando animaciones...</p></div>
-      <div class="blk"><label class="h" for="nueva">Agregar una palabra nueva</label><div class="row"><input class="in" id="nueva" maxlength="30" placeholder="Ejemplo: por favor" autocomplete="off"><button class="btn alt" id="btnAgregar">Agregar</button></div><p class="trad" id="aviso" role="status"></p></div>
-      <div class="blk"><label class="h" for="selPal">Palabra que vas a enseñar</label><select class="in" id="selPal"></select>
-        <button class="btn ancho" id="btnGrab">Grabar ejemplos (3 s)</button><p class="trad" id="cuenta"></p>
-        <button class="lk" id="btnBorrar">Borrar todos los ejemplos</button><button class="lk" id="btnQuitar">Quitar la palabra elegida</button></div>
-      <div class="blk"><p class="h">Guardado y respaldo</p>
-        <p class="trad" id="estadoGuardado">Los cambios autorizados se guardan en Firebase. En desarrollo local también puedes usar <code>node server.js</code>.</p>
-        <div class="row"><button class="btn alt" id="btnExportar" type="button">Exportar JSON</button><button class="btn alt" id="btnExportarJS" type="button">Exportar recordings.js</button></div>
-        <div class="row" style="margin-top:8px"><label class="btn alt" for="importar" style="cursor:pointer">Importar respaldo</label><input id="importar" type="file" accept="application/json,.json" hidden></div>
-        <div class="row" style="margin-top:8px"><button class="btn alt" id="btnRestablecer" type="button">Restablecer datos locales base</button></div>
-        <p class="trad" id="avisoRespaldo" role="status"></p>
+    <main class="w compacta">
+      <div class="page-head">
+        <p class="eyebrow">Modo desarrollador</p>
+        <h1>Entrenar señas</h1>
+        <p class="page-sub">Registra ejemplos, prueba el reconocimiento y gestiona los datos de entrenamiento. Esta sección está pensada para el administrador del proyecto.</p>
       </div>
-    </section>
+
+      <section class="card acceso-card" id="accesoDev">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Seguridad</p>
+            <h2>Acceso de administrador</h2>
+          </div>
+          <span class="chip">Cuenta autorizada</span>
+        </div>
+        <p id="avisoAuth" class="msg-info auth-status" role="status">Comprobando sesión...</p>
+
+        <div id="loginDev" class="login-grid">
+          <form id="formLogin" class="login-form" novalidate>
+            <label class="h" for="correoAdmin">Correo</label>
+            <input class="in" id="correoAdmin" type="email" autocomplete="username" maxlength="120" placeholder="correo@ejemplo.com">
+            <label class="h" for="claveAdmin">Contraseña</label>
+            <input class="in" id="claveAdmin" type="password" autocomplete="current-password" maxlength="120" placeholder="Ingresa tu contraseña">
+            <div class="row form-actions"><button class="btn" type="submit">Iniciar sesión</button></div>
+          </form>
+          <div class="login-note">
+            <p class="note-title">Acceso restringido</p>
+            <p class="trad">Solo cuentas autorizadas pueden administrar entrenamientos. Las contraseñas no se guardan en el navegador.</p>
+          </div>
+        </div>
+
+        <div id="sesionDev" class="blk sesion-dev">
+          <p class="h">Sesión</p>
+          <p class="trad" id="metaAdmin"></p>
+          <div class="row"><button class="btn alt" id="btnRefrescar" type="button">Actualizar permisos</button><button class="btn alt" id="btnSalir" type="button">Cerrar sesión</button></div>
+        </div>
+
+        <p id="estadoAuth" class="msg-info auth-status" role="status"></p>
+      </section>
+
+      <div id="panelDev" hidden>
+        <div class="paneles">
+          <section class="card panel">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">Captura</p>
+                <h2>Cámara y postura</h2>
+              </div>
+              <span class="chip">Entrenamiento</span>
+            </div>
+
+            <label class="h" for="selCam">Cámara</label>
+            <select class="in" id="selCam"><option value="">Cámara predeterminada</option></select>
+
+            <div class="escena">
+              <div class="cam"><video id="video" playsinline muted></video><canvas id="lienzo"></canvas><div class="estado" id="estado"><span class="dot"></span><span id="et">Cámara apagada</span></div><div class="msg" id="msg">Pulsa "Activar cámara" para empezar.</div></div>
+              <div class="avatar-box"><button class="btn-expandir" type="button" aria-label="Agrandar avatar" aria-pressed="false" title="Agrandar avatar">+</button><div class="avatar" id="avatar"></div></div>
+            </div>
+
+            <button class="btn ancho" id="btnCam">Activar cámara</button>
+            <div class="row ver-sena"><button class="btn alt" id="btnVer">Ver seña grabada en el avatar</button></div>
+            <p class="trad" id="avisoPostura" role="status"></p>
+            <p class="trad">El avatar copia el brazo completo (hombro, codo, muñeca y dedos) y mide la altura contra la cabeza y el pecho. Es una aproximación, no una seña de LSEC validada.</p>
+
+            <details class="ayuda"><summary>Consejos para grabar</summary><ul><li>Coloca las manos donde se vean bien en la cámara y mantén la seña durante los 3 segundos.</li><li>El botón <strong>+</strong> agranda el avatar y <strong>?</strong> cambia su apariencia.</li><li>Cada grabación se guarda sola.</li></ul></details>
+            <div class="voz-contenedor" data-voz="entrenar"></div>
+          </section>
+
+          <section class="card panel">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">Gestión</p>
+                <h2>Detección y registro</h2>
+              </div>
+              <span class="chip">Datos</span>
+            </div>
+
+            <p class="h">Seña detectada</p>
+            <output class="recibido" id="actual">Sin seña</output>
+
+            <div class="blk"><label class="h" for="txtProbar">Probar un mensaje en el avatar</label><div class="row"><input class="in" id="txtProbar" maxlength="120" placeholder="Ejemplo: hola 1" autocomplete="off"><button class="btn alt" id="btnProbarAvatar">Ver en el avatar</button></div><p class="trad" id="avisoProbar" role="status">Cargando animaciones...</p></div>
+
+            <div class="blk"><label class="h" for="nueva">Agregar una palabra nueva</label><div class="row"><input class="in" id="nueva" maxlength="30" placeholder="Ejemplo: por favor" autocomplete="off"><button class="btn alt" id="btnAgregar">Agregar</button></div><p class="trad" id="aviso" role="status"></p></div>
+
+            <div class="blk"><label class="h" for="selPal">Palabra que vas a enseñar</label><select class="in" id="selPal"></select>
+              <button class="btn ancho" id="btnGrab">Grabar ejemplos (3 s)</button><p class="trad" id="cuenta"></p>
+              <button class="lk" id="btnBorrar">Borrar todos los ejemplos</button><button class="lk" id="btnQuitar">Quitar la palabra elegida</button></div>
+
+            <div class="blk"><p class="h">Guardado y respaldo</p>
+              <p class="trad" id="estadoGuardado">Los cambios autorizados se guardan en Firebase. En desarrollo local también puedes usar <code>node server.js</code>.</p>
+              <div class="row"><button class="btn alt" id="btnExportar" type="button">Exportar JSON</button><button class="btn alt" id="btnExportarJS" type="button">Exportar recordings.js</button></div>
+              <div class="row backup-row"><label class="btn alt file-btn" for="importar">Importar respaldo</label><input id="importar" type="file" accept="application/json,.json" hidden></div>
+              <div class="row backup-row"><button class="btn alt" id="btnRestablecer" type="button">Restablecer datos locales base</button></div>
+              <p class="trad" id="avisoRespaldo" role="status"></p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
   </div>
 </div>
-</main>
+
 <script src="../js/app.js"></script><script src="../js/navigation.js"></script><script src="../js/firebaseConfig.js"></script><script src="../js/firebaseApp.js"></script><script src="../js/adminAuth.js"></script>
 <script src="../js/camera.js"></script><script src="../js/languageProcessor.js"></script>
 <script src="../data/vocabulary.js"></script><script src="../data/recordings.js"></script><script src="../data/phrases.js"></script><script src="../data/animationMappings.js"></script><script src="../js/avatar2D.js"></script><script src="../js/animationManager.js"></script><script src="../js/storage.js"></script><script src="../js/learnedSigns.js"></script><script src="../js/handToAvatar.js"></script><script src="../js/handDetection.js"></script><script src="../js/signRecognition.js"></script><script src="../js/backup.js"></script><script src="../js/translationEngine.js"></script><script src="../js/voiceSettings.js"></script><script src="../js/textToSpeech.js"></script><script src="../js/trainer.js"></script>

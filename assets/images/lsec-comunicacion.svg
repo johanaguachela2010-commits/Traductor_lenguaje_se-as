@@ -1,0 +1,119 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración de comunicación en Lengua de Señas Ecuatoriana</title>
+  <desc id="desc">Dos personas se comunican con señas y mensajes visuales, representando comunicación inclusiva en Ecuador.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4F8FF"/>
+      <stop offset="100%" stop-color="#E8F1FF"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24406E"/>
+      <stop offset="100%" stop-color="#13233D"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5A9BE8"/>
+      <stop offset="100%" stop-color="#2E6FD0"/>
+    </linearGradient>
+    <linearGradient id="soft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF4FF"/>
+    </linearGradient>
+    <linearGradient id="skin1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C9A8"/>
+      <stop offset="100%" stop-color="#DFA97F"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C98A5E"/>
+      <stop offset="100%" stop-color="#B06E46"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#13233D" flood-opacity="0.10"/>
+    </filter>
+    <filter id="softShadow" x="-5%" y="-5%" width="115%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#13233D" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="720" rx="36" fill="url(#bg)"/>
+  <circle cx="820" cy="120" r="140" fill="#DCEBFF" opacity="0.9"/>
+  <circle cx="120" cy="610" r="170" fill="#D7E8FF" opacity="0.75"/>
+  <circle cx="470" cy="360" r="250" fill="#FFFFFF" opacity="0.45"/>
+
+  <g fill="#7FB3F5">
+    <circle cx="150" cy="130" r="5"/><circle cx="176" cy="156" r="3"/><circle cx="792" cy="560" r="5"/><circle cx="820" cy="590" r="3"/>
+    <path d="M740 170l8 16 16 8-16 8-8 16-8-16-16-8 16-8z" fill="#9BC5F7"/>
+    <path d="M210 540l7 14 14 7-14 7-7 14-7-14-14-7 14-7z" fill="#9BC5F7"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M220 560c0-70 42-118 116-130l28-6 22 12 24-10 34 8c72 16 112 64 112 132" fill="url(#navy)"/>
+    <rect x="296" y="250" width="78" height="78" rx="28" fill="url(#skin1)"/>
+    <path d="M286 272c8-52 44-82 96-82 46 0 78 24 90 70-12 8-30 12-52 10-18-2-34-10-50-10-28 0-52 10-84 34z" fill="#233A63"/>
+    <path d="M355 334c-22 0-40-18-40-40v-8h80v8c0 22-18 40-40 40z" fill="#E8B996"/>
+    <circle cx="318" cy="292" r="5" fill="#24324A"/>
+    <circle cx="352" cy="292" r="5" fill="#24324A"/>
+    <path d="M322 318c8 8 20 8 28 0" fill="none" stroke="#A8684D" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M520 560c0-72 44-122 120-134l28-6 24 12 24-10 34 8c72 16 112 64 112 132" fill="#2D6CC0"/>
+    <rect x="598" y="246" width="78" height="82" rx="28" fill="url(#skin2)"/>
+    <path d="M586 270c8-56 46-88 102-88 42 0 76 24 86 68-10 10-28 16-50 16-20 0-38-8-56-8-28 0-54 12-82 36z" fill="#3A2418"/>
+    <path d="M657 334c-22 0-40-18-40-40v-8h80v8c0 22-18 40-40 40z" fill="#C98960"/>
+    <circle cx="620" cy="290" r="5" fill="#24324A"/>
+    <circle cx="654" cy="290" r="5" fill="#24324A"/>
+    <path d="M624 318c10 8 22 8 32 0" fill="none" stroke="#7A4A35" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="390" y="210" width="220" height="170" rx="24" fill="url(#soft)" stroke="#D6E4F8"/>
+    <path d="M470 380l20 34 20-34" fill="#F7FAFF" stroke="#D6E4F8"/>
+    <text x="500" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#13233D">Comunicación</text>
+    <text x="500" y="278" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#2563C9">sin barreras</text>
+    <g transform="translate(448 296)">
+      <rect x="0" y="0" width="42" height="42" rx="12" fill="#EAF2FF"/>
+      <path d="M13 28c6-2 10-6 12-12 2 4 5 7 9 9" fill="none" stroke="#2563C9" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="12" cy="16" r="2.3" fill="#2563C9"/>
+      <circle cx="30" cy="18" r="2.3" fill="#2563C9"/>
+    </g>
+    <g transform="translate(510 296)">
+      <rect x="0" y="0" width="42" height="42" rx="12" fill="#EAF2FF"/>
+      <path d="M10 24h22M10 30h14" fill="none" stroke="#2563C9" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M14 14h14a4 4 0 0 1 4 4v0a4 4 0 0 1-4 4H14z" fill="none" stroke="#2563C9" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M405 430c20-22 42-38 66-48 10-4 18 8 10 16l-28 28 48-10c12-2 16 14 4 20l-58 28c-24 12-52 10-74-4l-8-6z" fill="url(#skin1)" stroke="#D89F78" stroke-width="2"/>
+    <path d="M420 455l20-18M438 468l26-16M456 479l28-14" fill="none" stroke="#D89F78" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <path d="M585 452c-20-22-42-38-66-48-10-4-18 8-10 16l28 28-48-10c-12-2-16 14-4 20l58 28c24 12 52 10 74-4l8-6z" fill="url(#skin2)" stroke="#B97A57" stroke-width="2"/>
+    <path d="M570 477l-20-18M552 490l-26-16M534 501l-28-14" fill="none" stroke="#B97A57" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M170 210h170a22 22 0 0 1 22 22v44a22 22 0 0 1-22 22H236l-30 28v-28h-36a22 22 0 0 1-22-22v-44a22 22 0 0 1 22-22z" fill="#FFFFFF" stroke="#D7E5FA"/>
+    <circle cx="224" cy="254" r="6" fill="#4A90E8"/>
+    <circle cx="255" cy="254" r="6" fill="#7FB3F5"/>
+    <circle cx="286" cy="254" r="6" fill="#B9D7FB"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <path d="M640 150h160a22 22 0 0 1 22 22v44a22 22 0 0 1-22 22h-84l-28 26v-26h-48a22 22 0 0 1-22-22v-44a22 22 0 0 1 22-22z" fill="#FFFFFF" stroke="#D7E5FA"/>
+    <path d="M678 194h84M678 214h52" stroke="#5A93D8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="402" y="548" width="196" height="56" rx="18" fill="#13233D"/>
+    <circle cx="434" cy="576" r="16" fill="#2E78D6"/>
+    <path d="M428 582c4-2 7-5 8-10 2 3 4 5 7 7" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="458" y="583" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">LSEC</text>
+    <text x="526" y="583" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#C9DAF2">Ecuador</text>
+  </g>
+
+  <g transform="translate(760 420)" filter="url(#softShadow)">
+    <circle cx="38" cy="38" r="38" fill="#FFFFFF" stroke="#D7E5FA"/>
+    <circle cx="38" cy="24" r="5" fill="#2563C9"/>
+    <path d="M24 36h28M38 29v20l-10 14M38 49l10 14" fill="none" stroke="#2563C9" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

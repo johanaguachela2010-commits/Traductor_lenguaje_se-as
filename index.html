@@ -5,32 +5,148 @@
 <title>Traductor LSEC</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/home.css">
-<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#3B3FD8"><link rel="icon" href="assets/icons/icon-192.png">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#13233D"><link rel="icon" href="assets/icons/icon-192.png">
 </head>
 <body>
-<header class="top"><a class="logo" href="index.html"><span class="mk">L</span>Traductor LSEC</a>
-<button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
-<nav class="tabs" id="nav"><a href="#como">Cómo funciona</a><a href="#modalidad">Modalidades</a><a href="pages/local.html">Modo local</a><a href="pages/remote.html">Modo remoto</a><a href="pages/entrenar.html">Entrenar señas</a></nav></header>
-<main class="w">
-<section class="hero"><div class="hero-texto"><p class="h">Prototipo educativo</p>
-<h1>Comunicación entre personas sordas y oyentes</h1>
-<p class="lead">Traductor LSEC ayuda a que dos personas se comuniquen con señas, texto y voz. El avatar 2D copia el brazo completo y mostrará las señas de la Lengua de Señas Ecuatoriana que estén validadas.</p>
-<div class="acts"><a class="btn" href="#modalidad">Comenzar</a><a class="btn alt" href="pages/local.html">Modo local</a><a class="btn alt" href="pages/remote.html">Modo remoto</a></div></div>
-<div class="hero-avatar"><div class="avatar hero-lienzo" id="avatarHero"></div><span class="hero-pie">Avatar 2D · animación de demostración</span></div></section>
-<section class="sec" id="como"><h2>Cómo funciona</h2>
-<div class="grid g4">
-<article class="card"><span class="num">1</span><h3>Señas a texto y voz</h3><p>La cámara detecta la mano, un clasificador reconoce la seña y la app muestra la palabra y la pronuncia.</p></article>
-<article class="card"><span class="num">2</span><h3>Voz a texto</h3><p>El micrófono convierte lo que dices en texto, que puedes editar antes de enviarlo.</p></article>
-<article class="card"><span class="num">3</span><h3>Texto a voz</h3><p>Los mensajes escritos o recibidos se leen en voz alta.</p></article>
-<article class="card"><span class="num">4</span><h3>Texto a señas</h3><p>Una frase de la biblioteca validada se reproduce con el avatar 2D. Si no está, la app lo indica.</p></article>
-</div></section>
-<section class="sec" id="modalidad"><h2>Elige cómo comunicarte</h2>
-<div class="grid g2">
-<article class="card mode"><h3>Comunicación local</h3><p>Dos personas usan la aplicación desde una misma computadora.</p><a class="btn" href="pages/local.html">Entrar al modo local</a></article>
-<article class="card mode"><h3>Comunicación remota</h3><p>Dos personas usan dispositivos distintos y se conectan con una sala virtual.</p><a class="btn" href="pages/remote.html">Entrar al modo remoto</a></article>
-</div></section>
-</main>
-<footer>Traductor LSEC · prototipo educativo. No es un sistema certificado de interpretación.</footer>
+<div class="app-shell">
+  <aside class="sidebar" id="nav">
+    <a class="brand brand-desktop" href="index.html"><span class="brand-mark">L</span><span class="brand-text">Traductor LSEC<small>Lengua de Señas Ecuatoriana</small></span></a>
+    <nav class="side-nav" aria-label="Navegación principal">
+      <p class="side-label">Navegación</p>
+      <a href="index.html" data-page="index.html" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg><span>Inicio</span></a>
+      <a href="#como"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg><span>Cómo funciona</span></a>
+      <a href="#modalidad"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="8" y="13" width="8" height="7" rx="1.5"/></svg><span>Modalidades</span></a>
+      <p class="side-label">Modos</p>
+      <a href="pages/local.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="12" rx="2"/><path d="M8 19.5h8"/></svg><span>Modo local</span></a>
+      <a href="pages/remote.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="2.5"/><circle cx="17" cy="15" r="2.5"/><path d="M4 19c0-2.2 2.2-4 5-4s5 1.8 5 4M13.5 10c1.8 0 3.4.8 4.3 2"/></svg><span>Modo remoto</span></a>
+      <a href="pages/entrenar.html"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v4M12 17v4M4.2 7.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 16.8 7 14M17 7l2.8-2.8"/><circle cx="12" cy="12" r="3.2"/></svg><span>Entrenar señas</span></a>
+    </nav>
+    <div class="side-note">
+      <strong>Proyecto educativo</strong>
+      <p>Prototipo para apoyar la comunicación con Lengua de Señas Ecuatoriana.</p>
+    </div>
+  </aside>
+
+  <div class="app-main">
+    <header class="mobile-bar">
+      <a class="mobile-brand" href="index.html"><span class="brand-mark">L</span><span>Traductor LSEC</span></a>
+      <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+        <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menú</span>
+      </button>
+    </header>
+
+    <main class="w">
+      <section class="hero home-hero">
+        <div class="hero-texto">
+          <p class="hero-pill">Prototipo educativo</p>
+          <p class="eyebrow">Traductor LSEC</p>
+          <h1>Comunicación sin barreras</h1>
+          <p class="lead">Traductor LSEC ayuda a que personas sordas y oyentes se comuniquen con señas, texto y voz. Una herramienta clara y cercana para facilitar la interacción en Lengua de Señas Ecuatoriana.</p>
+          <div class="acts hero-actions">
+            <a class="btn" href="#modalidad">Comenzar</a>
+            <a class="btn alt" href="pages/local.html">Modo local</a>
+            <a class="btn alt" href="pages/remote.html">Modo remoto</a>
+          </div>
+          <ul class="hero-points" aria-label="Características principales">
+            <li>Señas, texto y voz</li>
+            <li>Uso local o remoto</li>
+            <li>Enfoque educativo</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-card">
+            <div class="visual-top">
+              <p class="visual-title">Lengua de Señas Ecuatoriana</p>
+              <span class="visual-badge">Comunicación inclusiva</span>
+            </div>
+            <figure class="hero-figure">
+              <img src="assets/images/lsec-comunicacion.svg" alt="Ilustración de dos personas comunicándose con señas y mensajes, representando la Lengua de Señas Ecuatoriana." width="960" height="720" loading="eager" decoding="async">
+            </figure>
+            <div class="avatar-preview">
+              <div class="avatar-preview-copy">
+                <p class="avatar-preview-label">Avatar 2D</p>
+                <p class="avatar-preview-text">Demostración del avatar usado en la aplicación.</p>
+              </div>
+              <div class="avatar hero-lienzo" id="avatarHero"></div>
+            </div>
+            <p class="visual-caption">Una experiencia pensada para acercar personas sordas y oyentes con claridad y respeto.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="como">
+        <div class="section-head">
+          <div>
+            <p class="h">Cómo funciona</p>
+            <h2>Una comunicación más clara, paso a paso</h2>
+          </div>
+          <p>La aplicación combina cámara, texto y voz para apoyar la comunicación en distintos momentos.</p>
+        </div>
+        <div class="grid g4">
+          <article class="card feature-card">
+            <span class="num">1</span>
+            <h3>Señas a texto y voz</h3>
+            <p>La cámara detecta la mano, un clasificador reconoce la seña y la app muestra la palabra y la pronuncia.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="num">2</span>
+            <h3>Voz a texto</h3>
+            <p>El micrófono convierte lo que dices en texto, que puedes editar antes de enviarlo.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="num">3</span>
+            <h3>Texto a voz</h3>
+            <p>Los mensajes escritos o recibidos se leen en voz alta para facilitar la comprensión.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="num">4</span>
+            <h3>Texto a señas</h3>
+            <p>Una frase de la biblioteca validada se reproduce con el avatar 2D. Si no está, la app lo indica.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="sec" id="modalidad">
+        <div class="section-head">
+          <div>
+            <p class="h">Modalidades</p>
+            <h2>Elige cómo comunicarte</h2>
+          </div>
+          <p>Selecciona el modo que mejor se adapte a la situación: en un mismo equipo o a distancia.</p>
+        </div>
+        <div class="grid g3">
+          <article class="card mode mode-card">
+            <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="4.5" width="17" height="12" rx="2"/><path d="M8 19.5h8"/></svg></div>
+            <h3>Modo local</h3>
+            <p>Dos personas usan la aplicación desde una misma computadora para comunicarse en el mismo lugar.</p>
+            <a class="btn card-link" href="pages/local.html">Entrar al modo local</a>
+          </article>
+          <article class="card mode mode-card">
+            <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="9" r="2.5"/><circle cx="17" cy="15" r="2.5"/><path d="M4 19c0-2.2 2.2-4 5-4s5 1.8 5 4M13.5 10c1.8 0 3.4.8 4.3 2"/></svg></div>
+            <h3>Modo remoto</h3>
+            <p>Dos personas se conectan desde dispositivos distintos mediante una sala virtual para comunicarse a distancia.</p>
+            <a class="btn card-link" href="pages/remote.html">Entrar al modo remoto</a>
+          </article>
+          <article class="card mode mode-card">
+            <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4M12 17v4M4.2 7.2l2.8 2.8M17 17l2.8 2.8M3 12h4M17 12h4M4.2 16.8 7 14M17 7l2.8-2.8"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+            <h3>Entrenar señas</h3>
+            <p>Registra y organiza ejemplos para mejorar el reconocimiento de señas dentro del proyecto.</p>
+            <a class="btn card-link" href="pages/entrenar.html">Entrar a entrenar señas</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p><strong>Traductor LSEC</strong> — prototipo educativo.</p>
+        <p>No es un sistema certificado de interpretación.</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
 <script src="js/avatar2D.js"></script><script src="js/app.js"></script><script src="js/navigation.js"></script>
 </body>
 </html>

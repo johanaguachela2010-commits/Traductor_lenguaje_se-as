@@ -171,7 +171,8 @@
       guardarArchivos();
     });
   };
-  $("btnProbar").onclick = reprobar;
+  const btnProbar = $("btnProbar");
+  if (btnProbar) btnProbar.onclick = reprobar;
   $("btnVer").onclick = () => {
     const id = selPal.value; if (!id) return;
     rep.reproducir("aprendida-" + id);

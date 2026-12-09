@@ -1,8 +1,9 @@
 // Guarda los archivos propios de la app para abrirla sin conexión. No guarda servicios externos
 // (MediaPipe, Firebase, voz en línea, videollamadas), que sí necesitan Internet.
-const VERSION = "lsec-v24";
+const VERSION = "lsec-v25";
 const ARCHIVOS = [
   "./", "index.html", "manifest.json",
+  "./assets/images/lsec-comunicacion.svg",
   "pages/local.html", "pages/remote.html", "pages/entrenar.html",
   "css/styles.css", "css/home.css", "css/local.css", "css/remote.css", "css/avatar.css", "css/voiceSettings.css",
   "js/app.js", "js/navigation.js", "js/camera.js", "js/languageProcessor.js", "js/avatar2D.js", "js/animationManager.js",
